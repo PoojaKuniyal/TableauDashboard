@@ -35,6 +35,7 @@ The goal is to explore how passengers rate different aspects of British Airwaysâ
 * **Russia** had only **2 reviews**, but still maintained a solid overall rating of **4.0**.
 * **USA** had **4.4** rating given by **128** customers.
 * **Boeing 747-400** stood out with the **highest rating of 4.7** among all aircraft types.
+* For **entertainment**, we can visualize that aircraft *A321, A320, A319* had **negative ratings** showing dissatisfaction among air passengers for these 3 aircraft.
 * The dashboard enables comparison of **average ratings across continents**, broken down by **traveler type, aircraft, and service aspects** such as seat comfort, staff service, and entertainment.
 
 ---
